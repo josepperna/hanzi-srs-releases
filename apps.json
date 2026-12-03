@@ -1,0 +1,23 @@
+{
+  "name": "Hanzi SRS",
+  "identifier": "com.josepperna.hanzisrs.source",
+  "subtitle": "Spaced repetition for Chinese characters",
+  "iconURL": "https://raw.githubusercontent.com/josepperna/hanzi-srs-releases/main/icon.png",
+  "website": "https://github.com/josepperna/hanzi-srs-releases",
+  "tintColor": "#216A4D",
+  "apps": [
+    {
+      "name": "Hanzi SRS",
+      "bundleIdentifier": "com.josepperna.hanzisrs",
+      "developerName": "Josep Perna",
+      "subtitle": "Spaced repetition for Chinese characters",
+      "localizedDescription": "An Anki-style spaced-repetition app for studying Chinese characters: shared decks that sync, FSRS scheduling, pinyin and meanings from CC-CEDICT, example sentences from Tatoeba, Mandarin text-to-speech, and import from Anki and CSV.",
+      "iconURL": "https://raw.githubusercontent.com/josepperna/hanzi-srs-releases/main/icon.png",
+      "tintColor": "#216A4D",
+      "category": "education",
+      "versions": [],
+      "appPermissions": { "entitlements": [], "privacy": {} }
+    }
+  ],
+  "news": []
+}
