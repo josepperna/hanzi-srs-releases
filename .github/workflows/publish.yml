@@ -2,10 +2,12 @@ name: Publish
 
 # The app repo's release workflow pushes HanziSRS.ipa and release.json to the `upload`
 # branch. This attaches the IPA to a GitHub Release, adds the version to apps.json
-# (the SideStore source) and deletes the branch.
+# (the SideStore source) and deletes the branch. A push runs the workflow file of the pushed
+# commit, so the upload commit is made on top of main; workflow_dispatch reruns a publish by hand.
 on:
   push:
     branches: [upload]
+  workflow_dispatch:
 
 concurrency:
   group: publish
