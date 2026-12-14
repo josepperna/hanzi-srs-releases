@@ -15,8 +15,21 @@
       "iconURL": "https://raw.githubusercontent.com/josepperna/hanzi-srs-releases/main/icon.png",
       "tintColor": "#216A4D",
       "category": "education",
-      "versions": [],
-      "appPermissions": { "entitlements": [], "privacy": {} }
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-14T20:32:33Z",
+          "localizedDescription": "- Review card: keep four-character words on one line\n- Due counts: the same number for a deck everywhere, plus a true daily total\n- Study in batches: a break after every N cards\n- Rotate the learning cards left once the queue runs out\n- Release iOS builds to SideStore on version tags\n- Mix up the order of returning learning cards and the day's reviews\n- Mix new cards into reviews; show same-day learning cards once the queue runs out\n- Pause a deck: stop reviewing it without leaving (#71)\n- App: follow-up questions about sentence practice feedback (#67)\n- Missed-day screen: full-screen alert after missing a study day (#68)\n- Worker: POST /v1/followup for questions about sentence feedback (#67)\n- Deploy sentence practice Worker on srs-worker.josepperna.com\n- Lint: don't resolve the Worker's imports from the root\n- Sentence practice in the app: practice sheet on the review card, My sentences (#39)\n- Sentence practice Worker: verify Firebase ID tokens, limit usage, ask the LLM (#39)\n- Style the default-deck setting, compact streak badge in headers\n- Review: hide the example sentence's pinyin and translation until tapped\n- App icon and splash: brush-style 学 on jade\n- Default deck for quick add, with a Quick add button on the home screen\n- Jade Material 3 theme, themed navigators and readable dark mode\n- Rules: accept a double cardCount (Android sends increment() as a double)\n- Retry permission-denied listeners so new decks open\n- Fix Android startup crash: update Expo patches, disable R8 for now\n- Import screen: importing needs a connection\n- Fix import tests in CI: don't load the generated dictionary\n- Import screen: pick a file, map columns, review and import with progress\n- Rewards every 30 streak days and escalating daily reminders (#34, #35)\n- Import: pick and open files on the device\n- Offline studying: cache, sync status bar and needs-a-connection guards (#50)\n- Import: dictionary backfill and chunked commit with progress",
+          "downloadURL": "https://github.com/josepperna/hanzi-srs-releases/releases/download/v1.0.0/HanziSRS.ipa",
+          "size": 38639421,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
